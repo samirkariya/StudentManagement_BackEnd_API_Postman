@@ -36,6 +36,20 @@ app.get("/", (req, res) => {
 
 
 // ==========================
+// 404 ERROR HANDLER
+// ==========================
+
+app.use((req, res) => {
+
+    res.status(404).json({
+        success: false,
+        message: "API route not found"
+    });
+
+});
+
+
+// ==========================
 // ROUTES
 // ==========================
 
