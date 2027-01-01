@@ -48,6 +48,21 @@ app.use("/api/courses", courseRoutes);
 app.use("/api/results", resultRoutes);
 
 
+
+// ==========================
+// 404 ERROR HANDLER
+// ==========================
+
+app.use((req, res) => {
+
+    res.status(404).json({
+        success: false,
+        message: "API route not found"
+    });
+
+});
+
+
 // ==========================
 // DATABASE CONNECTION
 // ==========================
