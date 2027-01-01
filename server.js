@@ -36,6 +36,20 @@ app.get("/", (req, res) => {
 
 
 // ==========================
+// ROUTES
+// ==========================
+
+app.use("/api", authRoutes);
+
+app.use("/api/students", studentRoutes);
+
+app.use("/api/courses", courseRoutes);
+
+app.use("/api/results", resultRoutes);
+
+
+
+// ==========================
 // 404 ERROR HANDLER
 // ==========================
 
@@ -47,19 +61,6 @@ app.use((req, res) => {
     });
 
 });
-
-
-// ==========================
-// ROUTES
-// ==========================
-
-app.use("/api", authRoutes);
-
-app.use("/api/students", studentRoutes);
-
-app.use("/api/courses", courseRoutes);
-
-app.use("/api/results", resultRoutes);
 
 
 // ==========================
